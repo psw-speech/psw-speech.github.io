@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PSW-Speech — Audio Demo</title>
+<title>Unbounded Length and Streamable Text-To-Speech with Prefixed Sliding Window Attention</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap');
 
@@ -43,7 +43,9 @@
   }
   header h1 {
     font-family: 'IBM Plex Mono', monospace;
-    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+    line-height: 1.2;
+    max-width: 900px;
     font-weight: 500;
     color: var(--text);
     letter-spacing: -.03em;
@@ -51,6 +53,17 @@
     padding-left: 1rem;
   }
   header h1 .accent { color: var(--accent); }
+  .paper-info { max-width: 860px; margin: 0 0 1.6rem; padding-left: calc(1rem + 3px); }
+  .paper-info .venue {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: .6rem;
+  }
+  .paper-info .authors { font-size: .9rem; color: #ccc; line-height: 1.6; }
+  .paper-info .affil { font-size: .8rem; color: #888; margin-top: .15rem; }
+  .paper-info .contact { font-family: 'IBM Plex Mono', monospace; font-size: .75rem; color: #888; margin-top: .5rem; }
+  .paper-info a { color: var(--accent); text-decoration: none; }
+  .paper-info a:hover { text-decoration: underline; }
   .abstract-block {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -634,7 +647,13 @@
 
 <header>
   <div class="title-row">
-    <h1>PSW<span class="accent">-</span>Speech &mdash; Audio Demo</h1>
+    <h1>Unbounded Length and Streamable Text-To-Speech with Prefixed Sliding Window Attention</h1>
+  </div>
+  <div class="paper-info">
+    <div class="venue">NeurIPS 2026 &middot; Audio demo</div>
+    <p class="authors">Théodor Lemerle, Diego Torres, Téo Guichoux, Nicolas Obin, Axel Roebel</p>
+    <p class="affil">STMS Lab, IRCAM, CNRS, Sorbonne Université, Paris, France</p>
+    <p class="contact">Contact: <a href="mailto:theodorlemerle@gmail.com">theodorlemerle@gmail.com</a></p>
   </div>
   <div class="abstract-block">
     <div class="abstract-label">Abstract</div>
