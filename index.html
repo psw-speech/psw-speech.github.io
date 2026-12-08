@@ -53,7 +53,7 @@
     padding-left: 1rem;
   }
   header h1 .accent { color: var(--accent); }
-  .paper-info { max-width: 860px; margin: 0 0 1.6rem; padding-left: calc(1rem + 3px); }
+  .paper-info { max-width: 1000px; margin: 0 0 1.6rem; padding-left: calc(1rem + 3px); }
   .paper-info .venue {
     font-family: 'IBM Plex Mono', monospace;
     font-size: .9rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
@@ -61,6 +61,7 @@
   }
   .paper-info .authors { font-size: 1.1rem; color: #ddd; line-height: 1.6; }
   .paper-info .affil { font-size: .88rem; color: #888; margin-top: .15rem; }
+  .paper-info .btn .ico { width: 1.05em; height: 1.05em; flex-shrink: 0; }
   .link-row { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
   .paper-info .btn {
     font-family: 'IBM Plex Mono', monospace; font-size: 1rem; font-weight: 500;
@@ -665,10 +666,10 @@
     <p class="authors">Théodor Lemerle, Diego Torres, Téo Guichoux, Nicolas Obin, Axel Roebel</p>
     <p class="affil">STMS Lab, IRCAM, CNRS, Sorbonne Université, Paris, France</p>
     <div class="link-row">
-      <a class="btn" href="https://openreview.net/pdf?id=sVwnrFCMYb" target="_blank" rel="noopener">&#128196; Paper</a>
-      <a class="btn" href="https://openreview.net/forum?id=sVwnrFCMYb" target="_blank" rel="noopener">&#128172; OpenReview</a>
-      <a class="btn" href="mailto:theodorlemerle@gmail.com">&#9993; theodorlemerle@gmail.com</a>
-      <span class="btn disabled">&lt;/&gt; Code coming soon</span>
+      <a class="btn" href="https://openreview.net/pdf?id=sVwnrFCMYb" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8"/></svg> Paper</a>
+      <a class="btn" href="https://openreview.net/forum?id=sVwnrFCMYb" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> OpenReview</a>
+      <a class="btn" href="mailto:theodorlemerle@gmail.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> Contact: theodorlemerle@gmail.com</a>
+      <span class="btn disabled"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> Code coming soon</span>
     </div>
   </div>
   <div class="abstract-block">
