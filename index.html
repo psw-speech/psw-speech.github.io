@@ -61,8 +61,18 @@
   }
   .paper-info .authors { font-size: 1.1rem; color: #ddd; line-height: 1.6; }
   .paper-info .affil { font-size: .88rem; color: #888; margin-top: .15rem; }
-  .paper-info .contact { font-family: 'IBM Plex Mono', monospace; font-size: .95rem; color: #aaa; margin-top: .7rem; }
-  .paper-info .code-note { font-family: 'IBM Plex Mono', monospace; font-size: .95rem; color: #aaa; margin-top: .35rem; }
+  .link-row { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
+  .paper-info .btn {
+    font-family: 'IBM Plex Mono', monospace; font-size: 1rem; font-weight: 500;
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .6rem 1.15rem; border-radius: 6px;
+    border: 1px solid var(--accent); color: var(--accent); background: rgba(77,143,255,.08);
+    text-decoration: none; transition: background .15s, color .15s;
+  }
+  .paper-info .btn:hover { background: rgba(77,143,255,.18); text-decoration: none; }
+  .paper-info .btn.primary { background: var(--accent); color: #0e0e10; }
+  .paper-info .btn.primary:hover { background: #6ea4ff; }
+  .paper-info .btn.disabled { border-color: var(--border); color: #888; background: transparent; cursor: default; }
   .paper-info a { color: var(--accent); text-decoration: none; }
   .paper-info a:hover { text-decoration: underline; }
   .abstract-block {
@@ -654,9 +664,11 @@
     <div class="venue">Accepted at NeurIPS 2026 (Main Track)</div>
     <p class="authors">Théodor Lemerle, Diego Torres, Téo Guichoux, Nicolas Obin, Axel Roebel</p>
     <p class="affil">STMS Lab, IRCAM, CNRS, Sorbonne Université, Paris, France</p>
-    <p class="contact">Contact: <a href="mailto:theodorlemerle@gmail.com">theodorlemerle@gmail.com</a></p>
-    <p class="code-note">Paper: <a href="https://www.researchgate.net/publication/417618236_Unbounded_Length_and_Streamable_Text-to-Speech_with_Prefixed_Sliding_Window_Attention" target="_blank" rel="noopener">ResearchGate</a></p>
-    <p class="code-note">Code coming soon.</p>
+    <div class="link-row">
+      <a class="btn primary" href="https://www.researchgate.net/publication/417618236_Unbounded_Length_and_Streamable_Text-to-Speech_with_Prefixed_Sliding_Window_Attention" target="_blank" rel="noopener">&#128196; Paper</a>
+      <a class="btn" href="mailto:theodorlemerle@gmail.com">&#9993; theodorlemerle@gmail.com</a>
+      <span class="btn disabled">&lt;/&gt; Code coming soon</span>
+    </div>
   </div>
   <div class="abstract-block">
     <div class="abstract-label">Abstract</div>
